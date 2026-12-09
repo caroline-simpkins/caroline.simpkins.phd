@@ -21,8 +21,8 @@ out_dir = "docs"
 #   twitter_handle = None
 title = "Caroline Simpkins, Ph.D."
 headshot="@root/images/carolinehead.jpeg"
-professional_title ="Postdoctoral Research Associate"
-professional_email ="claubacher1@gsu.edu"
+professional_title ="Ballet Science"
+professional_email ="caroline@ballet.science"
 google_scholar = "https://scholar.google.com/citations?user=DBGQn3cAAAAJ&hl=en"
 personal_email =None
 linkedin = "https://www.linkedin.com/in/carolinesimpkins/"
