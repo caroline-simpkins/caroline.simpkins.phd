@@ -6,6 +6,10 @@ title: Teaching
 
 ## Georgia State University
 
+### Fall 2026
+
+- KH7510 Graduate Biomechanics (Instructor of Record)
+
 ### Fall 2023
 
 - KH3600 Biomechanics (Instructor of Record)

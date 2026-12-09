@@ -1,6 +1,8 @@
 body {
   min-height: 75rem;
   padding-top: 4.5rem;
+  font-family: -apple-system, "Helvetica Neue";
+  font-size: 14pt;
   line-height: 1.25;
 }
 
@@ -47,21 +49,20 @@ ul.navbar {
   padding: 0;
   text-align: center;
   overflow: hidden;
-  /* GitHub template users, customize this color and update the comment below. */
-  /* Legacy Black --  https://styleguide.kennesaw.edu/logo-guidelines/colors.php */
-  background-color: #2D2926;
+  /* Navy Blue -- https://brand.gatech.edu/our-look/colors */
+  background-color: #051E39;
 }
 
 li.navbar-item {
   display: inline-block;
   vertical-align: middle;
+  font-size: 16pt
 }
 
 li.navbar-item a {
-  display: block;
-  /* GitHub template users, customize this color and update the comment below. */
-  /* Hooty Hoo Gold --  https://styleguide.kennesaw.edu/logo-guidelines/colors.php */
-  color: #ffc629;
+    display: block;
+      /* Gold -- https://brand.gatech.edu/our-look/colors */
+  color: #B39051;
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
@@ -69,9 +70,9 @@ li.navbar-item a {
 
 /* Change the link color to #111 (black) on hover */
 li.navbar-item a:hover {
-  /* GitHub template users, customize this color and update the comment below. */
-  /* Slap Rock Gray -- https://styleguide.kennesaw.edu/logo-guidelines/colors.php */
-  background-color: #B2B4B2;
+
+  /* Dark Gold -- https://brand.gatech.edu/our-look/colors */
+    background-color: #8F713D;
 }
 
 table.member-list {
